@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Number</title>
+</head>
+<body style="text-align: center; background-image: url(Screenshot\ 2026-06-21\ 152819.png); color: aqua; background-size: cover;">
+    <nav>
+        <a href="index.html" style="color: aqua; text-decoration: none; font-size: larger; border: 2px solid white; padding:3px; border-radius: 5px;">Home</a>
+    </nav>
+    <div>
+        <h1>Number Guessing Game</h1>
+        <p style="color: white;">Try and guess a random number between 1 to 100.</p>
+        <p style="color: white;">You have 10 attemps to guess the right number.</p>
+    </div>
+    <div id="game">
+        <form>
+            <h1>Guess the number!</h1>
+            <input type="text" id="num">
+            <button type="submit" id="submit">submit guess</button>
+            <p id="text"></p>
+            <p id = "prenum" style="color: white;">previous guess : </p>
+            <p id = "remaining" style="color: white;">remaining guess : 10</p>
+            <button type="button" id="new">New Game</button>
+            <button type="button" id="end">End Gmae</button>
+        </form>
+    </div>
+</body>
+<script src="project.js"></script>
+</html>
